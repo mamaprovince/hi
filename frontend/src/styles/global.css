@@ -1,0 +1,115 @@
+/* 全局样式：商业风格、简洁大气、无装饰性表情 */
+
+:root {
+  --bdyh-primary: #1f6feb;
+  --bdyh-primary-dark: #173e8c;
+  --bdyh-bg: #f5f7fb;
+  --bdyh-card: #ffffff;
+  --bdyh-border: #e5e7eb;
+  --bdyh-text: #1f2937;
+  --bdyh-text-secondary: #6b7280;
+  --bdyh-success: #16a34a;
+  --bdyh-warning: #d97706;
+  --bdyh-danger: #dc2626;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'PingFang SC', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont,
+    'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  color: var(--bdyh-text);
+  background: var(--bdyh-bg);
+}
+
+a {
+  color: var(--bdyh-primary);
+  text-decoration: none;
+}
+
+.bdyh-page {
+  padding: 20px 24px;
+}
+
+.bdyh-card {
+  background: var(--bdyh-card);
+  border: 1px solid var(--bdyh-border);
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+.bdyh-page-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--bdyh-text);
+  margin: 0 0 4px 0;
+}
+
+.bdyh-page-desc {
+  color: var(--bdyh-text-secondary);
+  margin-bottom: 16px;
+}
+
+.bdyh-section-title {
+  font-size: 15px;
+  font-weight: 600;
+  margin: 8px 0 12px 0;
+  padding-left: 8px;
+  border-left: 3px solid var(--bdyh-primary);
+}
+
+.bdyh-flex {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.bdyh-flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.bdyh-meta {
+  color: var(--bdyh-text-secondary);
+  font-size: 13px;
+}
+
+.bdyh-tag-strip {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 4px;
+  background: #eef2ff;
+  color: var(--bdyh-primary-dark);
+  font-size: 12px;
+  margin-right: 6px;
+  margin-bottom: 4px;
+}
+
+.bdyh-empty {
+  color: var(--bdyh-text-secondary);
+  text-align: center;
+  padding: 24px 0;
+}
+
+/* 评分进度条颜色覆盖 */
+.bdyh-score-high { color: var(--bdyh-success); font-weight: 600; }
+.bdyh-score-mid  { color: var(--bdyh-warning); font-weight: 600; }
+.bdyh-score-low  { color: var(--bdyh-danger);  font-weight: 600; }
+
+/* Element Plus 主题简单微调 */
+.el-button--primary {
+  --el-button-bg-color: var(--bdyh-primary);
+  --el-button-border-color: var(--bdyh-primary);
+  --el-button-hover-bg-color: var(--bdyh-primary-dark);
+  --el-button-hover-border-color: var(--bdyh-primary-dark);
+}
+
+.el-tag {
+  border-radius: 4px;
+}

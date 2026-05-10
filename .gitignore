@@ -1,0 +1,21 @@
+# PyCharm 配置
+.idea/
+*.iml
+
+# Python 虚拟环境
+venv/
+env/
+__pycache__/
+*.pyc
+
+# 前端依赖
+frontend/node_modules/
+frontend/dist/
+
+# 日志、缓存
+*.log
+.DS_Store
+
+# 数据库本地配置、密码文件（防止泄露账号密码）
+config.ini
+db_config.py
